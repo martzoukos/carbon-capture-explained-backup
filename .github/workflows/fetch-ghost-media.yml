@@ -1,0 +1,41 @@
+name: Fetch Ghost media
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - site/media-urls.txt
+      - .github/workflows/fetch-ghost-media.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images from the Ghost site
+        run: |
+          BASE=https://carbon-capture-explained.ghost.io
+          fail=0
+          while read -r path; do
+            [ -z "$path" ] && continue
+            dest="site/public$(python3 -c 'import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1]))' "$path")"
+            [ -f "$dest" ] && continue
+            mkdir -p "$(dirname "$dest")"
+            if ! curl -fsSL --retry 3 -o "$dest" "$BASE$path"; then
+              echo "FAILED: $path"; fail=$((fail+1)); rm -f "$dest"
+            fi
+          done < site/media-urls.txt
+          echo "failed: $fail"
+          find site/public -type f | wc -l
+          du -sh site/public
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/public
+          git diff --cached --quiet && exit 0
+          git commit -m "Add Ghost media files to site/public"
+          git push
