@@ -14,6 +14,12 @@ Backup of https://carbon-capture-explained.ghost.io/ (Ghost(Pro)), exported from
 
 Not included: members list (subscriber emails) and post analytics.
 
+## Next.js site (`site/`)
+
+A static Next.js rebuild of the blog, styled loosely after the Edition theme, deployed on Vercel (root directory `site`).
+Content lives in `site/content/content.json`, generated from `export.json` (published posts and pages only).
+Images are loaded from the old Ghost URL until the media files are copied into `site/public/content/images/`; then set `NEXT_PUBLIC_MEDIA_BASE=""` on Vercel.
+
 ## Restore into any Ghost site
 
 1. Ghost Admin → Settings → Advanced → Import/Export → Import → upload `export.json`.
