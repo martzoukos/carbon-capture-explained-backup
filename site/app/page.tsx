@@ -14,8 +14,7 @@ export default function Home() {
           <img className="cover-image" src={site.coverImage} alt="" />
         ) : null}
         <div className="cover-content container">
-          <h1 className="cover-title">{site.title}</h1>
-          <p className="cover-description">{site.description}</p>
+          <h1 className="cover-title">{site.description}</h1>
         </div>
       </section>
 
