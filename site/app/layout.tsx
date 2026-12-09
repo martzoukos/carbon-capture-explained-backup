@@ -32,8 +32,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {site.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={site.logo} alt={site.title} className="brand-logo" />
-              ) : null}
-              <span>{site.title}</span>
+              ) : (
+                <span>{site.title}</span>
+              )}
             </Link>
             <nav className="nav">
               {site.navigation.map((n) => (
