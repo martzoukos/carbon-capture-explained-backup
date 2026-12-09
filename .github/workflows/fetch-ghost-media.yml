@@ -2,10 +2,6 @@ name: Fetch Ghost media
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - site/media-urls.txt
-      - .github/workflows/fetch-ghost-media.yml
 
 permissions:
   contents: write

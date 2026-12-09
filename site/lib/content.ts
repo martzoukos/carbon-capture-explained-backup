@@ -24,10 +24,8 @@ export type Tag = {
   featureImage: string | null;
 };
 
-// Where images live. Until the media files are copied into /public, they are
-// served from the old Ghost site. Set NEXT_PUBLIC_MEDIA_BASE="" once they are local.
-const MEDIA_BASE =
-  process.env.NEXT_PUBLIC_MEDIA_BASE ?? "https://carbon-capture-explained.ghost.io";
+// Images are self-hosted from /public/content/images (copied from the Ghost site).
+const MEDIA_BASE = process.env.NEXT_PUBLIC_MEDIA_BASE ?? "";
 
 export function fixUrls(input: string): string;
 export function fixUrls(input: string | null): string | null;
