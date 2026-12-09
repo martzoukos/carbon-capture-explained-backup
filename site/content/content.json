@@ -74,7 +74,8 @@
         "industry-deep-dives"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "biochar-based-adsorbents-for-carbon-capture",
@@ -92,14 +93,15 @@
         "science-and-methods"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "about",
       "type": "page",
       "title": "About",
       "html": "<p>I am, <a href=\"https://www.linkedin.com/in/spirosmartzoukos/\">Spiros</a>, a Product Manager working in the tech industry who, as many in the world, is getting increasingly interested in Climate Change and the ways to solve that. Once, I saw a video of a Direct Air Capture plant and, as a former software engineer who loves things that (can) scale, I got hooked.</p><p>In the process I got more involved in projects, online courses and bootcamps, like the excellent one provided by <a href=\"https://bootup.airminers.org/\">Airminers</a>, so I got to find out about the more diverse options we have on removing Carbon Dioxide, such as Biochar, BECCS, Algae, Soil Carbon and more.</p><p><strong><a href=\"__GHOST_URL__/\">Carbon Capture Explained</a></strong> is my effort to document my learning journey and hopefully help other folks, who are coming from the tech industry like me, to learn about this fascinating nascent industry. </p>",
-      "excerpt": "I am, Spiros [https://www.linkedin.com/in/spirosmartzoukos/], a Product Manager\nworking in the tech industry who, as many in the world, is getting increasingly\ninterested in Climate Change and the way",
+      "excerpt": "I am, Spiros, a Product Manager\nworking in the tech industry who, as many in the world, is getting increasingly\ninterested in Climate Change and the way",
       "featureImage": "https://images.unsplash.com/photo-1501290741922-b56c0d0884af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTc3M3wwfDF8c2VhcmNofDJ8fHJlc2VhcmNofGVufDB8fHx8MTY0MTkyMTMwNw&ixlib=rb-1.2.1&q=80&w=2000",
       "featureImageAlt": null,
       "featureImageCaption": "Photo by <a href=\"https://unsplash.com/@dandimmock?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit\">Dan Dimmock</a> / <a href=\"https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit\">Unsplash</a>",
@@ -108,14 +110,15 @@
       "featured": false,
       "tags": [],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": false
     },
     {
       "slug": "biochar",
       "type": "post",
       "title": "Carbon Capture and Removal with Biochar",
       "html": "<p>In my previous article, where I wrote about <a href=\"__GHOST_URL__/carbon-offsets-and-which-to-choose/\">buying carbon offsets</a>, I made the case for the importance of durable offsets: it's crucial that the carbon dioxide you pay to get sequestered is not in risk of leaking back into the atmosphere after a couple of decades. Trees fall (no pun intended), by nature, into the lower end of that scale and more advanced methods like mineralization and geological sequestration fall in the higher end.</p><p>But there is a problem, or rather an expected result of the market needs around durable offsets: there is a huge supply of cheap forest and agriculture credits in voluntary markets whereas you can only hope to be as huge as spotify or microsoft in order to get some looks in the millennia-scale class of offsets (geological sequestration and mineralization with DAC, BECCS). This picture is not bound to change as experts state that we are still at least a decade away from affordable DAC offsets (<a href=\"https://climeworks.com/subscriptions\">climeworks </a>currently charge 1000€/tnCO2, whereas <a href=\"https://nori.com/remove-carbon\">nori</a> with their regenerative agriculture projects charge 15$/tnCO2).</p><h2 id=\"biochars-potential-for-carbon-capture-and-removal\">Biochar's potential for carbon capture and removal</h2><p>Enter Biochar, the hot cousin of charcoal that gets created in high temperatures (700C) in low or zero oxygen conditions. Or reenter, Biochar, because it turns out that it's not a new thing. Here's a short history lesson:</p><ul><li>First, <a href=\"http://biochar.info/?p=en.terra_preta\">thousands of years ago</a>, Amazonian natives burned wood and other biomass in deep pits, then scattered the remains across their soil to improve their fertility.</li><li>Then, <a href=\"https://theburningquestion.substack.com/p/why-isnt-biochar-big-part-ii\">in the seventies</a>, the back-to-the-land movement labeled biochar as their rebellious act against industrial mono-culture agriculture, by making their own biochar and using it instead.</li></ul><p>And, now, in the heat of carbon removal we have companies that are rediscovering biochar as product not for soil improvement, but as a reliable carbon removal offset option. Here's an unscientific, but kinda accurate diagram of where carbon removal offsets fall:</p><figure class=\"kg-card kg-image-card kg-card-hascaption\"><img src=\"__GHOST_URL__/content/images/2022/01/image-2.png\" class=\"kg-image\" alt=\"A chart mapping permanent and short term carbon removal pathways like dac, mineralization versus forests, soil and how biochar sits in the sweet spot between them\" loading=\"lazy\" width=\"1568\" height=\"1058\" srcset=\"__GHOST_URL__/content/images/size/w600/2022/01/image-2.png 600w, __GHOST_URL__/content/images/size/w1000/2022/01/image-2.png 1000w, __GHOST_URL__/content/images/2022/01/image-2.png 1568w\" sizes=\"(min-width: 720px) 720px\"><figcaption>Upper right position is better with a preference to \"upper\"</figcaption></figure><p>Biochar can hold its captured carbon dioxide for centuries or even thousands of years, so it sits in that sweet spot between the few but long-term removal companies and plenty but short-term capture forest offset companies. </p><p>And more attention seems to fall upon this industry, so that blue cross is going to move further to the right. You don't believe me? Ask <a href=\"https://segment.com/\">Segment</a>'s former CEO who, in a Michael Jordan hiatus like move, changed an entire sport and assumed the CEO role of <a href=\"https://charmindustrial.com/\">Charm Industrial</a>:</p><figure class=\"kg-card kg-embed-card\"><blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">After nearly 11 years leading <a href=\"https://twitter.com/segment?ref_src=twsrc%5Etfw\">@Segment</a> from its infancy to the world’s leading Customer Data Platform, today is my last day at Twilio Segment. Starting Monday I will be working full-time on <a href=\"https://twitter.com/CharmIndustrial?ref_src=twsrc%5Etfw\">@CharmIndustrial</a>, focused on permanent carbon removal via bio-oil sequestration. /1</p>&mdash; Peter Reinhardt (@reinpk) <a href=\"https://twitter.com/reinpk/status/1479469730943488001?ref_src=twsrc%5Etfw\">January 7, 2022</a></blockquote>\n<script async src=\"https://platform.twitter.com/widgets.js\" charset=\"utf-8\"></script>\n</figure><h2 id=\"how-do-you-make-biochar\">How do you make Biochar?</h2><p>There is one main process that is involved in making Biochar, which is Pyrolysis. Here's how it works:</p><ul><li>Take any kind of biomass, trees, branches, leaves, other agricultural waste, nut shells, corn, wheat, basically any organic matter that has Carbon in it and that is, preferably, not alive or has any other useful purpose (like food). Considering that global crop residue is at around <a href=\"https://www.greenbiz.com/article/scientists-around-world-are-turning-agricultural-waste-food-packaging-and-skincare-products#:~:text=Globally%2C%20crop%20residues%20%E2%80%94%20the%20plant,of%20agricultural%20greenhouse%20gas%20emissions.\">5.5 billion tons</a> per year, and that a ton of biochar can hold about <a href=\"https://www.carboncommentary.com/blog/2007/11/11/biochar-can-sequester-carbon-cheaply#:~:text=Burning%20a%20tonne%20of%20biochar,carbon%20would%20generate%203.667%20tonnes.)\">3.5 its weight</a> in Carbon Dioxide, you can imagine that the potential is huge - until you realize that all this residue is not gathered in one place, so you will either have to create a lot of small facilities and use land for this specific purpose (and the side effect of creating bio-oil).</li><li>Then burn it in 350C-900C with no oxygen and product biochar and a lot of gases which can be condensed into liquid bio-oil, so you also have this side benefit. This is <a href=\"https://en.wikipedia.org/wiki/Pyrogenic_carbon_capture_and_storage\">Pyrolysis</a>, and as such high temperatures are involved, you can bet that you need to use renewable energy in order to be able to sell those carbon offsets. </li></ul><p>While it sounds like you can do this process at home (and <a href=\"https://www.allotment-garden.org/composts-fertilisers/biochar-terra-preta/how-to-make-biochar-at-home/#:~:text=You%20can%20make%20biochar%20at,off%20clouds%20of%20white%20smoke.\">you can</a>), there are some issues that can trip you up, if you plan to do this at scale:</p><ul><li>Consistency in production is difficult, as you have different type of feedstock with varying levels of humidity, temperature and residence time.</li><li>If you plan to sell offsets, you need to scale a lot otherwise selling it at 100$/ton will not suffice when it costs you 300$ to make it.</li><li>Selling it as a soil amendment solution is actually trickier than it sounds: it's not enough to just throw it to the ground but it needs microbial and nutrient enhancement (some feed it to their animals first before it's being passed out from their system, rich in N and P, to the soil).</li></ul><p>And these are the tip of the iceberg, read this <a href=\"https://theburningquestion.substack.com/p/why-biochar-isnt-big-part-3\">great article</a> from \"The Burning Question\" to understand that while it's easy to create biochar in your garden, it's not the same game if you want to do this at scale and sell either offsets or agricultural products.</p><p>Here's also a nice video that I found that explains how a Pyrolysis Kiln works:</p><figure class=\"kg-card kg-embed-card\"><iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/5AjIcxJHxns?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></figure><h2 id=\"what-does-the-biochar-industry-look-like\">What does the Biochar industry look like</h2><p>This is by no means an exhaustive list but here's an airtable of all the biochar companies I could find in:</p><ul><li>Stripe and Microsoft's offset purchases in the past years.</li><li>Puro.earth in which they have 24 Biochar projects across their CORC and pre-CORC market (\"certified\" and \"not yet certified\" projects)</li><li>Wren (they have one Biochar project)</li></ul><p>If you have one that you would like added, let me know by sending an email at hello@carboncaptureexplained.com.</p><!--kg-card-begin: html--><iframe class=\"airtable-embed\" src=\"https://airtable.com/embed/shrcSl9h8Pn7qlaSP?backgroundColor=orange&viewControls=on\" frameborder=\"0\" onmousewheel=\"\" width=\"100%\" height=\"533\" style=\"background: transparent; border: 1px solid #ccc;\"></iframe><!--kg-card-end: html--><p>If you want a list of biochar producers who are not necessarily selling offsets, you can also have a look at <a href=\"https://www.energy-xprt.com/companies/keyword-biochar-15990\">this list</a> from Energy XPRT.</p><p>This seems to be a very exciting industry to watch. Just the carbon sequestration potential alone is exciting as it seems to win in both the capture and the removal bits against the other technologies:</p><ul><li>It's less expensive than DAC, it's more tested (for thousands of years) and less complex technically (Nature basically does the capture part for us).</li><li>It's more durable than trees and regenerative agriculture in a very meaningful scale for the context of climate change (we know that we need to reduce emissions in the next couple of decades so we need at least a century of removal).</li></ul><p>One caveat is that in order to sell these offsets you first need, for regulatory reasons, to sell the actual soil improvement product. This is viewed as a blocker by some companies in the industry and it's also a reason why you don't see any companies only doing offsets (and burying the biochar for example).</p><p>Lastly, Biochar's magic porous nature which acts beneficially to the soil also has another use: water filtration via adsorption. When I read that, I wondered whether its adsorbing capabilities could be used in another familiar use case to ours: Direct Air Capture. <br>It turns out that <a href=\"https://www.sciencedirect.com/science/article/pii/S1364032119307907\">I'm not the only one</a> with that thought, and I promise to you that this will be another article in the near future.</p>",
-      "excerpt": "In my previous article, where I wrote about buying carbon offsets\n[https://www.carboncaptureexplained.com/carbon-offsets-and-which-to-choose/], I\nmade the case for the importance of durable offsets: i",
+      "excerpt": "In my previous article, where I wrote about buying carbon offsets, I\nmade the case for the importance of durable offsets: i",
       "featureImage": "__GHOST_URL__/content/images/2022/01/agrigas-biochar.jpg",
       "featureImageAlt": "A picture of biochar",
       "featureImageCaption": null,
@@ -126,7 +129,8 @@
         "industry-deep-dives"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": false
     },
     {
       "slug": "carbon-offsets-and-which-to-choose",
@@ -142,7 +146,8 @@
       "featured": true,
       "tags": [],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "how-direct-air-capture-works-at-carbon-engineering",
@@ -158,7 +163,8 @@
       "featured": false,
       "tags": [],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": false
     },
     {
       "slug": "carbon-capture-and-the-shipping-industry",
@@ -176,7 +182,8 @@
         "industry-deep-dives"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "why-we-need-carbon-capture",
@@ -192,7 +199,8 @@
       "featured": false,
       "tags": [],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "applications-of-carbon-dioxide",
@@ -210,7 +218,8 @@
         "science-and-methods"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "how-do-we-capture-carbon-from-the-air",
@@ -228,7 +237,8 @@
         "science-and-methods"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     },
     {
       "slug": "exa-peta-tons-and-joules",
@@ -247,7 +257,8 @@
         "science-and-methods"
       ],
       "metaTitle": null,
-      "metaDescription": null
+      "metaDescription": null,
+      "customExcerpt": true
     }
   ]
 }

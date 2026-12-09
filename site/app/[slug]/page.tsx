@@ -46,7 +46,7 @@ export default async function PostPage({ params }: Props) {
           </div>
         ) : null}
         <h1 className="post-title">{post.title}</h1>
-        {isPost && post.excerpt ? <p className="post-excerpt">{post.excerpt}</p> : null}
+        {isPost && post.customExcerpt ? <p className="post-excerpt">{post.excerpt}</p> : null}
         {isPost ? (
           <p className="meta">
             {site.author.name} · {formatDate(post.publishedAt)}

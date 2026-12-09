@@ -6,6 +6,7 @@ export type Post = {
   title: string;
   html: string;
   excerpt: string;
+  customExcerpt: boolean;
   featureImage: string | null;
   featureImageAlt: string | null;
   featureImageCaption: string | null;
